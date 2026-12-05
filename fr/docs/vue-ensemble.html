@@ -663,13 +663,14 @@ p.doc-p { font-size: 15px; line-height: 1.8; color: var(--text); margin-bottom: 
         <span><span class="check-no">—</span> Non disponible</span>
       </div>
 
-      <p class="doc-p"><strong>Plan Free :</strong> MakerStocks propose aussi un plan Free (jusqu'à 20 matières premières et 5 recettes actives, coût réel FIFO, synchro du stock Shopify, alertes de stock bas, lots et DLC en lecture seule). Consultez la <a href="../pricing.html">page tarifs</a> pour les plans et limites actuels.</p>
+      <p class="doc-p">Plans et prix : voir la <a href="../pricing.html">page tarifs</a>. Les plans payants commencent par un essai gratuit de 14 jours.</p>
       <div class="feature-table-wrap">
         <table class="feature-table">
           <thead>
             <tr>
               <th style="width:42%; text-align:left">Fonctionnalité</th>
               <th style="width:9%">Interface</th>
+              <th>Free</th>
               <th>Starter</th>
               <th>Pro</th>
               <th>Business</th>
@@ -677,53 +678,57 @@ p.doc-p { font-size: 15px; line-height: 1.8; color: var(--text); margin-bottom: 
           </thead>
           <tbody>
 
-            <tr class="group-row"><td colspan="5">Gestion des matières premières</td></tr>
-            <tr><td>Catalogue matières premières</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Coût unitaire & valeur du stock</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Seuils d'alerte de stock</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Entrées & ajustements de stock</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Historique des mouvements</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Traçabilité lots & DLC</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Transferts inter-entrepôts</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
-            <tr><td>Import données CSV / Excel</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr class="group-row"><td colspan="6">Gestion des matières premières</td></tr>
+            <tr><td>Catalogue matières premières</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Limite de matières premières</td><td><span class="iface-badge iface-d">D</span></td><td class="check-part">20</td><td class="check-part">200</td><td class="check-part">∞</td><td class="check-part">∞</td></tr>
+            <tr><td>Coût unitaire & valeur du stock</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Seuils d'alerte de stock</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Entrées & ajustements de stock</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Historique des mouvements</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Traçabilité lots & DLC</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-part">Lecture seule</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Transferts inter-entrepôts</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+            <tr><td>Import données CSV / Excel</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
 
-            <tr class="group-row"><td colspan="5">Recettes & production</td></tr>
-            <tr><td>Gestion des recettes (BOM)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Lien recette ↔ produit BigCommerce/Shopify</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>COGS matières premières</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>COGS complet (MO + charges)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Lancer / planifier un run de production</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Déduction automatique FIFO (à la vente)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Limite de recettes actives</td><td><span class="iface-badge iface-d">D</span></td><td class="check-part">50</td><td class="check-part">∞</td><td class="check-part">∞</td></tr>
+            <tr class="group-row"><td colspan="6">Recettes & production</td></tr>
+            <tr><td>Gestion des recettes (BOM)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Lien recette ↔ produit BigCommerce/Shopify</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>COGS matières premières</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>COGS complet (MO + charges)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Lancer / planifier un run de production</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Déduction automatique FIFO (à la vente)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Limite de recettes actives</td><td><span class="iface-badge iface-d">D</span></td><td class="check-part">5</td><td class="check-part">50</td><td class="check-part">∞</td><td class="check-part">∞</td></tr>
 
-            <tr class="group-row"><td colspan="5">Approvisionnements fournisseurs</td></tr>
-            <tr><td>Gestion des fournisseurs</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Bons de commande fournisseurs</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Réception mobile avec saisie lots</td><td><span class="iface-badge iface-m">M</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr class="group-row"><td colspan="6">Approvisionnements fournisseurs</td></tr>
+            <tr><td>Gestion des fournisseurs</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Bons de commande fournisseurs</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Prévision des achats de matières</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Réception mobile avec saisie lots</td><td><span class="iface-badge iface-m">M</span></td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
 
-            <tr class="group-row"><td colspan="5">Produits & ventes</td></tr>
-            <tr><td>Synchronisation catalogue BigCommerce/Shopify</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Stock produits finis par entrepôt</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Lots & DLC produits finis</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Commandes B2B (revendeurs)</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+            <tr class="group-row"><td colspan="6">Produits & ventes</td></tr>
+            <tr><td>Synchronisation catalogue BigCommerce/Shopify</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Stock produits finis par entrepôt</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Lots & DLC produits finis</td><td><span class="iface-badge iface-d">D</span></td><td class="check-part">Lecture seule</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Commandes B2B (revendeurs)</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
 
-            <tr class="group-row"><td colspan="5">Pilotage & alertes</td></tr>
-            <tr><td>Alertes stock bas (matières & produits)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Alertes prévisionnelles (runs planifiés)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Rapport consommation matières</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
-            <tr><td>Export comptable XLSX</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
-            <tr><td>Rapport P&L par produit</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+            <tr class="group-row"><td colspan="6">Pilotage & alertes</td></tr>
+            <tr><td>Alertes stock bas (matières & produits)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Alertes prévisionnelles (runs planifiés)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Rapport de traçabilité et de rappel, exports</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Rapport consommation matières</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+            <tr><td>Export comptable XLSX</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+            <tr><td>Rapport P&L par produit</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
 
-            <tr class="group-row"><td colspan="5">Organisation & équipe</td></tr>
-            <tr><td>Utilisateurs inclus &amp; appareils mobiles</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-part">1</td><td class="check-part">10</td><td class="check-part">∞</td></tr>
-            <tr><td>Nombre d'entrepôts</td><td><span class="iface-badge iface-d">D</span></td><td class="check-part">1</td><td class="check-part">1</td><td class="check-part">Multiples</td></tr>
-            <tr><td>Gestion des ateliers (workshops)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr class="group-row"><td colspan="6">Organisation & équipe</td></tr>
+            <tr><td>Utilisateurs inclus</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-part">1</td><td class="check-part">1</td><td class="check-part">10</td><td class="check-part">∞</td></tr>
+            <tr><td>Application mobile</td><td><span class="iface-badge iface-m">M</span></td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Nombre d'emplacements</td><td><span class="iface-badge iface-d">D</span></td><td class="check-part">1</td><td class="check-part">1</td><td class="check-part">1</td><td class="check-part">Multiples</td></tr>
+            <tr><td>Gestion des ateliers (workshops)</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
 
-            <tr class="group-row"><td colspan="5">Intégration & autres</td></tr>
-            <tr><td>Intégration native BigCommerce/Shopify</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Interface multilingue (FR / EN / ES)</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Mode sombre</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
-            <tr><td>Support prioritaire</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+            <tr class="group-row"><td colspan="6">Intégration & autres</td></tr>
+            <tr><td>Intégration native BigCommerce/Shopify</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Interface multilingue (FR / EN / ES)</td><td><span class="iface-badge iface-dm">D+M</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Mode sombre</td><td><span class="iface-badge iface-d">D</span></td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+            <tr><td>Support prioritaire</td><td><span class="iface-badge iface-d">D</span></td><td class="check-no">—</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
 
           </tbody>
         </table>

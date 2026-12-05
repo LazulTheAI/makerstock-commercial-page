@@ -711,13 +711,13 @@ code.inline { font-family:var(--font-mono); font-size:12.5px; background:var(--g
       <div class="critical-header">
         <div class="critical-eyebrow">Point critique 4.5</div>
         <h2 class="critical-title">Calcul du COGS — <em>méthode et composantes</em></h2>
-        <p class="critical-lead">Le COGS (Cost of Goods Sold — coût de revient) est calculé automatiquement à chaque run terminé. Sa précision dépend du plan souscrit : le plan Starter ne couvre que les matières premières, le plan Pro ajoute la main-d'œuvre et les charges, le plan Business permet le rapport P&L complet.</p>
+        <p class="critical-lead">Le COGS (Cost of Goods Sold — coût de revient) est calculé automatiquement à chaque run terminé. Sa précision dépend du plan souscrit : les plans Free et Starter ne couvrent que les matières premières, le plan Pro ajoute la main-d'œuvre et les charges, le plan Business permet le rapport P&L complet.</p>
       </div>
 
       <div class="subsection-title">Formule selon le plan</div>
 
       <div class="formula-box">
-        <div class="formula-title">COGS — Starter (matières premières uniquement)</div>
+        <div class="formula-title">COGS — Free &amp; Starter (matières premières uniquement)</div>
         <div class="formula-eq">
           <span class="line"><span class="var">COGS</span> <span class="op">=</span> Σ ( <span class="var">qté_lot</span> <span class="op">×</span> <span class="var">coût_unit_lot</span> ) <span class="comment">par lot FIFO consommé</span></span>
         </div>
@@ -754,9 +754,9 @@ code.inline { font-family:var(--font-mono); font-size:12.5px; background:var(--g
         <div class="mechanic-item">
           <div class="mechanic-icon blue">📤</div>
           <div class="mechanic-body">
-            <div class="mechanic-title">Export comptable XLSX (Pro+)</div>
+            <div class="mechanic-title">Export comptable XLSX (Business)</div>
             <div class="mechanic-desc">Disponible depuis Pilotage → Rapports. Exporte sur la période choisie : mouvements de stock, valorisation FIFO, COGS détaillé par run et par produit, récapitulatif des charges. Format structuré, compatible avec les logiciels comptables courants. Méthode des coûts complets, valorisation FIFO, mention légale incluse.</div>
-            <span class="mechanic-badge mb-pro">Pro+</span>
+            <span class="mechanic-badge mb-pro">Business</span>
           </div>
         </div>
         <div class="mechanic-item">
