@@ -1,4 +1,4 @@
-# MakerStock — Structure du projet pour déploiement Vercel
+# MakerStocks — Structure du projet pour déploiement Vercel
 
 ## Arborescence complète
 

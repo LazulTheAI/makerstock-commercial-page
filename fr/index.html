@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MakerStocks — Gestion de production pour artisans e-commerce</title>
-<meta name="description" content="Gestion de production pour artisans e-commerce : matières premières, recettes, coût de revient, traçabilité lots et DLC. 14 jours gratuits." />
+<title>MakerStocks – Suivi des matières, recettes et lots</title>
+<meta name="description" content="MakerStocks suit matières premières, recettes, lots et DLC pour les fabricants sur Shopify, avec le coût réel FIFO par lot. Plan gratuit disponible." />
 <link rel="canonical" href="https://www.makerstocks.com/fr/" />
 <link rel="alternate" hreflang="fr"      href="https://www.makerstocks.com/fr/" />
 <link rel="alternate" hreflang="en"      href="https://www.makerstocks.com/en/" />
@@ -13,10 +13,97 @@
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="fr_FR" />
 <meta property="og:url" content="https://www.makerstocks.com/fr/" />
-<meta property="og:title" content="MakerStocks — Gestion de production pour artisans e-commerce" />
-<meta property="og:description" content="Gestion de production pour artisans e-commerce : matières premières, recettes, coût de revient, traçabilité lots et DLC. 14 jours gratuits." />
-<meta property="og:image" content="https://www.makerstocks.com/img/banner.PNG" />
+<meta property="og:title" content="MakerStocks – Suivi des matières, recettes et lots" />
+<meta property="og:description" content="MakerStocks suit matières premières, recettes, lots et DLC pour les fabricants sur Shopify, avec le coût réel FIFO par lot. Plan gratuit disponible." />
+<meta property="og:image" content="https://www.makerstocks.com/img/banner.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
+<!-- TODO: add the BigCommerce listing URL and social profiles to "sameAs" once confirmed -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.makerstocks.com/#organization",
+      "name": "MakerStocks",
+      "url": "https://www.makerstocks.com/",
+      "logo": "https://www.makerstocks.com/img/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rennes",
+        "addressCountry": "FR"
+      },
+      "sameAs": [
+        "https://apps.shopify.com/makerstocks"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.makerstocks.com/#software",
+      "name": "MakerStocks",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://www.makerstocks.com/fr/",
+      "description": "Application de production et de traçabilité par lot pour les fabricants qui vendent sur Shopify : matières premières, recettes, ordres de production, lots, dates de péremption et coût réel FIFO par lot.",
+      "inLanguage": "fr",
+      "publisher": {
+        "@id": "https://www.makerstocks.com/#organization"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://www.makerstocks.com/fr/pricing.html"
+        },
+        {
+          "@type": "Offer",
+          "name": "Starter",
+          "price": "29",
+          "priceCurrency": "USD",
+          "url": "https://www.makerstocks.com/fr/pricing.html",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "29",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M",
+            "unitText": "MONTH"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro",
+          "price": "59",
+          "priceCurrency": "USD",
+          "url": "https://www.makerstocks.com/fr/pricing.html",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "59",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M",
+            "unitText": "MONTH"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Business",
+          "price": "99",
+          "priceCurrency": "USD",
+          "url": "https://www.makerstocks.com/fr/pricing.html",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "99",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M",
+            "unitText": "MONTH"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -188,7 +275,7 @@ p.body-text { font-size: .9375rem; color: var(--text-muted); line-height: 1.75; 
   padding: 5rem 2rem 4rem;
   background:
     linear-gradient(
-299deg, rgba(255, 255, 255, -0.06) 0%, rgba(255, 255, 255,0.85) 54%, rgba(255, 255, 255, .97) 100%), url(../img/banner.PNG) center 100% / cover no-repeat;
+299deg, rgba(255, 255, 255, -0.06) 0%, rgba(255, 255, 255,0.85) 54%, rgba(255, 255, 255, .97) 100%), url(../img/banner.jpg) center 100% / cover no-repeat;
   border-bottom: 1px solid var(--surface-border);
 }
 
@@ -540,7 +627,7 @@ p.body-text { font-size: .9375rem; color: var(--text-muted); line-height: 1.75; 
 .tgl.on { background: var(--surface-card); color: var(--text-color); border-color: var(--surface-border); box-shadow: var(--shadow-sm); }
 .save-badge { background: var(--primary-50); color: var(--e700); border-radius: 20px; padding: .125rem .5rem; font-size: .6875rem; font-weight: 700; margin-left: .3125rem; }
 
-.pricing-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; max-width: 880px; margin: 0 auto; }
+.pricing-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; max-width: 1100px; margin: 0 auto; }
 .pcard { padding: 1.5rem; display: flex; flex-direction: column; gap: 1.25rem; transition: box-shadow var(--transition); }
 .pcard:hover { box-shadow: var(--shadow); }
 .pcard.pop { border-color: var(--e500); box-shadow: 0 0 0 1px var(--e500), var(--shadow-lg); position: relative; }
@@ -560,6 +647,23 @@ p.body-text { font-size: .9375rem; color: var(--text-muted); line-height: 1.75; 
 .pf.off { opacity: .45; }
 .pcta { margin-top: auto; }
 .pcta a { display: block; text-align: center; justify-content: center; }
+
+/* ── Makers by trade ── */
+.makers-section { background: var(--surface-card); border-top: 1px solid var(--surface-border); }
+.makers-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 3rem; }
+.maker-card { padding: 1.5rem; display: flex; flex-direction: column; gap: .75rem; }
+.maker-icon { width: 2.5rem; height: 2.5rem; border-radius: var(--radius); background: var(--primary-50); display: flex; align-items: center; justify-content: center; font-size: 1.125rem; }
+.maker-title { font-size: 1rem; font-weight: 700; color: var(--text-color); }
+.maker-desc { font-size: .8125rem; color: var(--text-muted); line-height: 1.6; }
+.maker-list { list-style: none; display: flex; flex-direction: column; gap: .375rem; margin-top: auto; padding-top: .5rem; }
+.maker-list li { font-size: .8125rem; color: var(--text-color); display: flex; gap: .5rem; line-height: 1.45; }
+.maker-list li::before { content: '✓'; color: var(--e500); font-weight: 700; flex-shrink: 0; }
+.eu-note { margin-top: 2.5rem; text-align: center; font-size: .9375rem; color: var(--text-color); font-weight: 600; }
+.eu-small { margin-top: .375rem; text-align: center; font-size: .75rem; color: var(--text-dim); }
+.result-header.free { background: var(--surface-ground); border-color: var(--surface-border); }
+.result-header.free .result-plan-label { color: var(--text-muted); }
+.pf.plus { font-weight: 600; color: var(--text-color); }
+.pricing-link { text-align: center; margin-top: 2rem; }
 
 /* ── Final CTA ── */
 .final { text-align: center; background: linear-gradient(180deg, var(--surface-ground) 0%, var(--surface-card) 100%); border-top: 1px solid var(--surface-border); }
@@ -592,9 +696,11 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
   .workflow-steps { grid-template-columns: repeat(2,1fr); }
   .workflow-steps::before { display: none; }
   .testi-grid, .pricing-cards { grid-template-columns: 1fr; }
+  .makers-grid { grid-template-columns: 1fr 1fr; }
   .final { padding: 4rem 1rem; }
   footer { flex-direction: column; gap: 1.25rem; text-align: center; }
 }
+@media (max-width:600px) { .makers-grid { grid-template-columns: 1fr; } }
 </style>
 <style>.lang-switcher{display:flex;gap:.25rem;margin-left:.5rem}.lang-btn{padding:.25rem .5rem;border-radius:var(--radius-sm,5px);font-size:.75rem;font-weight:700;text-decoration:none;color:var(--muted,#6b7280);border:1px solid var(--border,#e5e7eb);background:transparent;transition:all .15s}.lang-btn:hover,.lang-btn.active{background:var(--e500,#10b981);border-color:var(--e500,#10b981);color:#fff}</style>
 </head>
@@ -603,15 +709,16 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
 <!-- NAV -->
 <nav>
   <a class="nav-logo" href="#">
-    <img src="../img/logo.png" alt="MakerStocks" style="height:36px;width:auto;">
+    <img src="../img/logo.png" alt="MakerStocks" width="36" height="36" style="height:36px;width:auto;">
   </a>
   <div class="nav-links">
-    <a href="#how">Comment ça marche</a>
+    <a href="#makers">Pour qui ?</a>
     <a href="#features">Fonctionnalités</a>
-    <a href="#pricing">Tarifs</a>
+    <a href="pricing.html">Tarifs</a>
     <a href="docs/vue-ensemble.html" target="_blank">Documentation</a>
   </div>
   <div class="nav-cta">
+    <a href="https://apps.shopify.com/makerstocks?utm_source=makerstocks.com&amp;utm_medium=website&amp;utm_campaign=home-fr&amp;utm_content=nav" class="btn btn-primary" rel="noopener">Installer gratuitement</a>
   </div>
 <div class="lang-switcher"><a href="/fr/" class="lang-btn active">FR</a><a href="/en/" class="lang-btn">EN</a><a href="/es/" class="lang-btn">ES</a></div>
 </nav>
@@ -622,22 +729,18 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
     <div class="reveal">
       <div class="hero-badge">
         <div class="hero-badge-dot"></div>
-        App Store officielle
+        Shopify App Store · aussi sur BigCommerce
       </div>
-      <h1 class="hero-title">
-        Vous fabriquez.<br>
-        Votre boutique vend.<br>
-        <span class="em">Qui gère l'atelier ?</span>
-      </h1>
-      <p class="hero-sub">MakerStocks synchronise votre production avec votre boutique en ligne — matières premières, recettes, runs, traçabilité lots. Tout ce que votre plateforme e-commerce ne fait pas, fait pour vous.</p>
+      <h1 class="hero-title">MakerStocks : suivez chaque lot,<br><span class="em">de la matière première au produit fini.</span></h1>
+      <p class="hero-sub">Coût réel, traçabilité des lots et dates de péremption pour les fabricants qui vendent sur Shopify.</p>
       <div class="hero-actions">
-        <a href="#configurator" class="btn btn-primary btn-lg">Trouver mon plan →</a>
-        <a href="#how" class="btn btn-outlined btn-lg">Voir comment ça marche</a>
+        <a href="https://apps.shopify.com/makerstocks?utm_source=makerstocks.com&amp;utm_medium=website&amp;utm_campaign=home-fr&amp;utm_content=hero" class="btn btn-primary btn-lg" rel="noopener">Installer gratuitement sur Shopify →</a>
+        <a href="pricing.html" class="btn btn-outlined btn-lg">Voir les tarifs</a>
       </div>
       <div class="hero-proof">
-        <div class="proof-item"><span class="proof-check">✓</span> 14 jours gratuits</div>
-        <div class="proof-item"><span class="proof-check">✓</span> Sans carte bancaire</div>
-        <div class="proof-item"><span class="proof-check">✓</span> Installation en 5 min</div>
+        <div class="proof-item"><span class="proof-check">✓</span> Plan gratuit disponible</div>
+        <div class="proof-item"><span class="proof-check">✓</span> 14 jours d'essai gratuit sur les plans payants</div>
+        <div class="proof-item"><span class="proof-check">✓</span> Données hébergées dans l'UE</div>
       </div>
     </div>
 
@@ -663,21 +766,21 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
   <div class="inner cfg-grid">
     <div class="reveal">
       <div class="section-tag">Configurateur de plan</div>
-      <h2 class="section-title">Quel plan vous<br><span class="em">correspond ?</span></h2>
-      <p class="body-text">Répondez à 4 questions sur votre atelier — on vous recommande le plan qui correspond exactement à votre situation, avec uniquement les fonctionnalités dont vous avez besoin aujourd'hui.</p>
+      <h2 class="section-title">Quel plan<br><span class="em">vous correspond ?</span></h2>
+      <p class="body-text">Répondez à 4 questions sur votre atelier — nous vous recommandons le plan adapté, à commencer par le plan Free s'il suffit.</p>
 
       <ul class="cfg-pain-list">
         <li class="cfg-pain-item">
-          <div class="cfg-pain-icon green">📦</div>
-          <div><div class="cfg-pain-title">Stock, alertes & traçabilité dans tous les plans</div><div class="cfg-pain-desc">Matières premières, BOM, alertes de stock, traçabilité lots & DLC et synchronisation BigCommerce & Shopify sont disponibles dès le Starter.</div></div>
+          <div class="cfg-pain-icon green">🌱</div>
+          <div><div class="cfg-pain-title">Plan Free : coût réel, synchro du stock et alertes</div><div class="cfg-pain-desc">Jusqu'à 20 matières premières et 5 recettes, avec le coût réel FIFO, la synchronisation du stock Shopify et les alertes de stock bas. Lots et DLC en lecture seule.</div></div>
         </li>
         <li class="cfg-pain-item">
           <div class="cfg-pain-icon blue">🔬</div>
-          <div><div class="cfg-pain-title">Multi-entrepôts (jusqu'à 3) & commandes fournisseurs dès le Pro</div><div class="cfg-pain-desc">Pour les ateliers qui grandissent : plusieurs sites de stockage et gestion des achats fournisseurs.</div></div>
+          <div><div class="cfg-pain-title">Starter : traçabilité complète des lots et DLC</div><div class="cfg-pain-desc">Saisie des lots et des dates de péremption, rapport de traçabilité et de rappel, exports et application mobile — jusqu'à 200 matières premières et 50 recettes.</div></div>
         </li>
         <li class="cfg-pain-item">
-          <div class="cfg-pain-icon amber">🏭</div>
-          <div><div class="cfg-pain-title">Entrepôts illimités & ventes B2B en Business</div><div class="cfg-pain-desc">Pour les ateliers avec de nombreux sites, une équipe étendue et des revendeurs à gérer.</div></div>
+          <div class="cfg-pain-icon amber">📈</div>
+          <div><div class="cfg-pain-title">Pro &amp; Business : prévisions, équipe et emplacements</div><div class="cfg-pain-desc">Pro ajoute la prévision des achats, les commandes fournisseurs et jusqu'à 10 utilisateurs. Business ajoute les emplacements multiples, les transferts de lots, le P&amp;L et les commandes B2B.</div></div>
         </li>
       </ul>
     </div>
@@ -686,7 +789,7 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
       <div class="card cfg-card">
         <div class="cfg-card-head">
           <div class="cfg-card-title">Configurez votre plan</div>
-          <div class="cfg-card-sub">4 questions · Recommandation instantanée</div>
+          <div class="cfg-card-sub">4 questions · Recommandation immédiate</div>
         </div>
         <div class="cfg-card-body">
           <div class="cfg-dots">
@@ -700,39 +803,39 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
             <div class="cfg-q-step">Question 1 / 4</div>
             <div class="cfg-q-label">Combien de recettes actives avez-vous (ou prévoyez-vous) ?</div>
             <div class="cfg-options">
-              <div class="cfg-option" onclick="pick(this,1,'starter')"><div class="cfg-radio"></div>Moins de 20 recettes</div>
-              <div class="cfg-option" onclick="pick(this,1,'pro')"><div class="cfg-radio"></div>Entre 20 et 100 recettes</div>
-              <div class="cfg-option" onclick="pick(this,1,'business')"><div class="cfg-radio"></div>Plus de 100 recettes</div>
+              <div class="cfg-option" onclick="pick(this,1,'free')"><div class="cfg-radio"></div>Jusqu'à 5 recettes</div>
+              <div class="cfg-option" onclick="pick(this,1,'starter')"><div class="cfg-radio"></div>De 6 à 50 recettes</div>
+              <div class="cfg-option" onclick="pick(this,1,'pro')"><div class="cfg-radio"></div>Plus de 50 recettes</div>
             </div>
           </div>
 
           <div class="cfg-q" id="q2">
             <div class="cfg-q-step">Question 2 / 4</div>
-            <div class="cfg-q-label">Avez-vous des obligations de traçabilité sur vos matières premières ?</div>
+            <div class="cfg-q-label">Devez-vous enregistrer des lots et des dates de péremption (cosmétiques, savons, alimentaire, bougies…) ?</div>
             <div class="cfg-options">
-              <div class="cfg-option" onclick="pick(this,2,'starter')"><div class="cfg-radio"></div>Non, pas de contraintes réglementaires</div>
-              <div class="cfg-option" onclick="pick(this,2,'pro')"><div class="cfg-radio"></div>Oui — cosmétiques, alimentaire, compléments…</div>
-              <div class="cfg-option" onclick="pick(this,2,'pro')"><div class="cfg-radio"></div>Je veux le faire par rigueur de fabrication</div>
+              <div class="cfg-option" onclick="pick(this,2,'free')"><div class="cfg-radio"></div>Non, j'ai surtout besoin du coût réel et de la synchro du stock</div>
+              <div class="cfg-option" onclick="pick(this,2,'starter')"><div class="cfg-radio"></div>Oui — saisie des lots et rapport de rappel</div>
+              <div class="cfg-option" onclick="pick(this,2,'pro')"><div class="cfg-radio"></div>Oui, et je veux prévoir mes achats de matières</div>
             </div>
           </div>
 
           <div class="cfg-q" id="q3">
             <div class="cfg-q-step">Question 3 / 4</div>
-            <div class="cfg-q-label">Avez-vous des opérateurs en atelier qui ont besoin d'accéder à l'outil ?</div>
+            <div class="cfg-q-label">Combien de personnes utiliseront MakerStocks ?</div>
             <div class="cfg-options">
-              <div class="cfg-option" onclick="pick(this,3,'starter')"><div class="cfg-radio"></div>Je travaille seul(e)</div>
-              <div class="cfg-option" onclick="pick(this,3,'pro')"><div class="cfg-radio"></div>1 à 3 personnes</div>
-              <div class="cfg-option" onclick="pick(this,3,'business')"><div class="cfg-radio"></div>Plus de 3 personnes</div>
+              <div class="cfg-option" onclick="pick(this,3,'free')"><div class="cfg-radio"></div>Moi seul(e)</div>
+              <div class="cfg-option" onclick="pick(this,3,'pro')"><div class="cfg-radio"></div>De 2 à 10 personnes</div>
+              <div class="cfg-option" onclick="pick(this,3,'business')"><div class="cfg-radio"></div>Plus de 10 personnes</div>
             </div>
           </div>
 
           <div class="cfg-q" id="q4">
             <div class="cfg-q-step">Question 4 / 4</div>
-            <div class="cfg-q-label">Vendez-vous à des revendeurs B2B ou gérez-vous plusieurs entrepôts ?</div>
+            <div class="cfg-q-label">Comment stockez-vous et vendez-vous ?</div>
             <div class="cfg-options">
-              <div class="cfg-option" onclick="pick(this,4,'starter')"><div class="cfg-radio"></div>Non, uniquement ma boutique BigCommerce ou Shopify</div>
-              <div class="cfg-option" onclick="pick(this,4,'pro')"><div class="cfg-radio"></div>Oui, jusqu'à 3 sites de stockage, pas de revendeurs B2B</div>
-              <div class="cfg-option" onclick="pick(this,4,'business')"><div class="cfg-radio"></div>Oui, des revendeurs B2B ou plus de 3 sites de stockage</div>
+              <div class="cfg-option" onclick="pick(this,4,'free')"><div class="cfg-radio"></div>Un seul emplacement, uniquement ma boutique en ligne</div>
+              <div class="cfg-option" onclick="pick(this,4,'pro')"><div class="cfg-radio"></div>Un seul emplacement, je commande régulièrement à mes fournisseurs</div>
+              <div class="cfg-option" onclick="pick(this,4,'business')"><div class="cfg-radio"></div>Plusieurs emplacements, ou des revendeurs B2B</div>
             </div>
           </div>
 
@@ -744,11 +847,8 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
             </div>
             <p class="result-why" id="rWhy"></p>
             <ul class="result-features" id="rFeats"></ul>
-            <div class="email-row">
-              <input type="email" class="email-input" placeholder="votre@email.com" id="emailInput">
-              <button class="btn btn-primary" onclick="submitEmail()">Démarrer →</button>
-            </div>
-            <div class="result-note">14 jours gratuits sur le plan recommandé · Sans carte bancaire</div>
+            <a href="https://apps.shopify.com/makerstocks?utm_source=makerstocks.com&amp;utm_medium=website&amp;utm_campaign=home-fr&amp;utm_content=configurator" class="btn btn-primary" id="rCta" rel="noopener" style="justify-content:center">Installer sur Shopify →</a>
+            <div class="result-note" id="rNote"></div>
             <button class="restart-btn" onclick="restart()">↩ Recommencer</button>
           </div>
 
@@ -779,6 +879,61 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
   </div>
 </section>
 
+<!-- MAKERS -->
+<section class="makers-section" id="makers">
+  <div class="inner">
+    <div class="reveal" style="text-align:center">
+      <div class="section-tag">Pour qui ?</div>
+      <h2 class="section-title" style="margin-bottom:.5rem">Conçu pour les fabricants qui doivent<br><span class="em">tracer chaque lot.</span></h2>
+      <p class="section-lead" style="margin:0 auto; max-width:640px">Quand un client signale une réaction ou qu'un fournisseur rappelle un ingrédient, vous devez savoir quels lots finis ont utilisé quel lot — en quelques minutes, pas en quelques jours.</p>
+    </div>
+    <div class="makers-grid">
+      <div class="maker-card card reveal" style="transition-delay:0.00s">
+        <div class="maker-icon">🧴</div>
+        <h3 class="maker-title">Cosmétiques et soins</h3>
+        <p class="maker-desc">Chaque lot fini est relié aux lots d'ingrédients qu'il a consommés, avec numéros de lot et dates de péremption — les enregistrements attendus par la réglementation cosmétique européenne (règlement (CE) n° 1223/2009, BPF ISO 22716).</p>
+        <ul class="maker-list">
+          <li>Rappel : retrouver tous les produits fabriqués avec un lot</li>
+          <li>DLC sur chaque ingrédient</li>
+          <li>Allergènes et INCI par matière première</li>
+        </ul>
+      </div>
+      <div class="maker-card card reveal" style="transition-delay:0.08s">
+        <div class="maker-icon">🧼</div>
+        <h3 class="maker-title">Savons</h3>
+        <p class="maker-desc">Huiles, soude, parfums et additifs suivis par lot. Coût réel par lot, calculé à partir des lots réellement consommés (FIFO) — pas d'une moyenne.</p>
+        <ul class="maker-list">
+          <li>Coût réel par lot</li>
+          <li>Historique des lots pour les savons vendus comme cosmétiques</li>
+          <li>Stock fini synchronisé avec Shopify</li>
+        </ul>
+      </div>
+      <div class="maker-card card reveal" style="transition-delay:0.16s">
+        <div class="maker-icon">🍯</div>
+        <h3 class="maker-title">Alimentaire</h3>
+        <p class="maker-desc">DLC et DDM sur chaque ingrédient, consommation priorisée par date de péremption et traçabilité du fournisseur jusqu'au client — l'« amont-aval » exigé par le droit alimentaire européen (règlement (CE) n° 178/2002).</p>
+        <ul class="maker-list">
+          <li>Consommation par date de péremption</li>
+          <li>Traçabilité lot fournisseur → client</li>
+          <li>Moins de pertes sur les ingrédients à date courte</li>
+        </ul>
+      </div>
+      <div class="maker-card card reveal" style="transition-delay:0.24s">
+        <div class="maker-icon">🕯️</div>
+        <h3 class="maker-title">Bougies</h3>
+        <p class="maker-desc">Cire, mèches et huiles parfumées suivies par lot, pour retrouver les bougies concernées si un fournisseur change une formule ou met à jour une fiche de données de sécurité.</p>
+        <ul class="maker-list">
+          <li>Coût réel par bougie</li>
+          <li>Historique des lots par parfum</li>
+          <li>Alertes de stock bas sur la cire et les mèches</li>
+        </ul>
+      </div>
+    </div>
+    <p class="eu-note reveal">🇪🇺 Développé à Rennes, en France. Vos données sont hébergées dans l'UE (Allemagne) et traitées conformément au RGPD.</p>
+    <p class="eu-small">MakerStocks vous fournit les enregistrements de traçabilité ; il ne remplace pas vos propres obligations réglementaires.</p>
+  </div>
+</section>
+
 <!-- FEATURES -->
 <section id="features" style="background:var(--surface-card); border-top:1px solid var(--surface-border);">
   <div class="inner">
@@ -790,10 +945,10 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
           <h3 class="fb-title">Vos recettes.<br><span class="em">Votre cadence.</span></h3>
           <p class="fb-desc">Créez vos BOM en quelques minutes. MakerStocks calcule le <strong>coût de revient (COGS)</strong> de chaque recette à la volée, batch par batch. Planifiez vos runs depuis le bureau, laissez vos opérateurs les exécuter depuis l'atelier via l'interface mobile dédiée.</p>
           <ul class="fb-list">
-            <li class="fb-item">Jusqu'à 20 recettes en Starter, 100 en Pro, illimitées en Business — <strong>COGS calculé à la volée</strong></li>
+            <li class="fb-item">5 recettes en Free, 50 en Starter, illimitées dès Pro — <strong>coût réel calculé à la volée</strong></li>
             <li class="fb-item">Runs planifiés ou immédiats — file d'attente intelligente</li>
-            <li class="fb-item">Interface mobile dédiée pour les opérateurs terrain</li>
-            <li class="fb-item">Export CSV traçabilité sur chaque run terminé</li>
+            <li class="fb-item">Application mobile dédiée pour les opérateurs terrain (dès Starter)</li>
+            <li class="fb-item">Rapport de traçabilité et de rappel, exports CSV (dès Starter)</li>
           </ul>
         </div>
         <div class="sshot">
@@ -822,7 +977,7 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
 
       <div class="fblock reveal">
         <div>
-          <div class="fb-tag">Interface mobile</div>
+          <div class="fb-tag">Application mobile</div>
           <h3 class="fb-title">L'atelier dans<br><span class="em">la poche.</span></h3>
           <p class="fb-desc">Vos opérateurs n'ont pas besoin d'un ordinateur. Le shell mobile couvre exactement ce dont ils ont besoin sur le terrain, sans accès aux données financières ni à la configuration.</p>
           <ul class="fb-list">
@@ -847,109 +1002,117 @@ footer { background: var(--surface-card); border-top: 1px solid var(--surface-bo
 <section class="pricing-section" id="pricing">
   <div class="inner">
     <div class="pricing-header reveal">
-      <div class="section-tag">Tarification</div>
-      <h2 class="section-title">Simple. Transparent.<br><span class="em">Adapté à votre taille.</span></h2>
+      <div class="section-tag">Tarifs</div>
+      <h2 class="section-title">Commencez gratuitement.<br><span class="em">Évoluez quand vous devez tracer vos lots.</span></h2>
     </div>
     <div class="pricing-cards">
 
       <div class="pcard card reveal">
+        <div class="pname">Free</div>
+        <div>
+          <div class="pprice"><span class="pcur">$</span><span class="pamount">0</span><span class="pper">/mois</span></div>
+        </div>
+        <div class="pdesc">Pour démarrer : coût réel et synchro du stock.</div>
+        <div class="pdiv"></div>
+        <ul class="pfeatures">
+          <li class="pf"><span class="c">✓</span>Jusqu'à 20 matières premières</li>
+          <li class="pf"><span class="c">✓</span>Jusqu'à 5 recettes actives</li>
+          <li class="pf"><span class="c">✓</span>Coût réel (FIFO) et synchro du stock Shopify</li>
+          <li class="pf"><span class="c">✓</span>Alertes de stock bas</li>
+          <li class="pf"><span class="c">✓</span>Lots et DLC (lecture seule)</li>
+          <li class="pf"><span class="c">✓</span>1 emplacement · 1 utilisateur</li>
+        </ul>
+        <div class="pcta"><a href="https://apps.shopify.com/makerstocks?utm_source=makerstocks.com&amp;utm_medium=website&amp;utm_campaign=home-fr&amp;utm_content=pricing-free" class="btn btn-primary-outlined" style="width:100%" rel="noopener">Installer gratuitement</a></div>
+      </div>
+
+      <div class="pcard card pop reveal" style="transition-delay:0.1s">
+        <div class="pop-badge">Recommandé</div>
         <div class="pname">Starter</div>
         <div>
-          <div class="pprice"><span class="pcur">$</span><span class="pamount" id="ps">29</span><span class="pper">/mois</span></div>
+          <div class="pprice"><span class="pcur">$</span><span class="pamount">29</span><span class="pper">/mois</span></div>
         </div>
-        <div class="pdesc">Idéal pour démarrer la gestion de votre production artisanale.</div>
+        <div class="pdesc">Traçabilité complète des lots et des DLC.</div>
         <div class="pdiv"></div>
         <ul class="pfeatures">
-          <li class="pf"><span class="c">✓</span>Jusqu'à 20 recettes actives</li>
-          <li class="pf"><span class="c">✓</span>1 entrepôt</li>
-          <li class="pf"><span class="c">✓</span>Gestion des matières premières</li>
-          <li class="pf"><span class="c">✓</span>Sync BigCommerce & Shopify</li>
-          <li class="pf"><span class="c">✓</span>Runs de production</li>
-          <li class="pf"><span class="c">✓</span>Import CSV / Excel</li>
-          <li class="pf"><span class="c">✓</span>Alertes de stock & traçabilité lots/DLC</li>
-          <li class="pf"><span class="c">✓</span>Application mobile (1 utilisateur)</li>
-          <li class="pf off"><span class="x">—</span>Gestion multi-entrepôts</li>
-          <li class="pf off"><span class="x">—</span>Commandes B2B & rapports avancés</li>
+          <li class="pf plus">Tout le plan Free, plus :</li>
+          <li class="pf"><span class="c">✓</span>Jusqu'à 200 matières premières</li>
+          <li class="pf"><span class="c">✓</span>Jusqu'à 50 recettes actives</li>
+          <li class="pf"><span class="c">✓</span>Saisie des lots et DLC</li>
+          <li class="pf"><span class="c">✓</span>Rapport de traçabilité et de rappel, exports</li>
+          <li class="pf"><span class="c">✓</span>Application mobile</li>
+          <li class="pf"><span class="c">✓</span>1 emplacement · 1 utilisateur</li>
         </ul>
-        <div class="pcta"><a href="#configurator" class="btn btn-primary-outlined" style="width:100%">Commencer l'essai</a></div>
+        <div class="pcta"><a href="https://apps.shopify.com/makerstocks?utm_source=makerstocks.com&amp;utm_medium=website&amp;utm_campaign=home-fr&amp;utm_content=pricing-starter" class="btn btn-primary" style="width:100%" rel="noopener">Démarrer l'essai gratuit</a></div>
       </div>
 
-      <div class="pcard card pop reveal" style="transition-delay:.1s">
-        <div class="pop-badge">Recommandé</div>
+      <div class="pcard card reveal" style="transition-delay:0.2s">
         <div class="pname">Pro</div>
         <div>
-          <div class="pprice"><span class="pcur">$</span><span class="pamount" id="pp">59</span><span class="pper">/mois</span></div>
+          <div class="pprice"><span class="pcur">$</span><span class="pamount">59</span><span class="pper">/mois</span></div>
         </div>
-        <div class="pdesc">Pour les ateliers en croissance avec des besoins avancés.</div>
+        <div class="pdesc">Pour les ateliers en croissance qui anticipent leurs achats.</div>
         <div class="pdiv"></div>
         <ul class="pfeatures">
-          <li class="pf"><span class="c">✓</span>Jusqu'à 100 recettes actives</li>
-          <li class="pf"><span class="c">✓</span>Jusqu'à 3 entrepôts</li>
-          <li class="pf"><span class="c">✓</span>Gestion des matières premières</li>
-          <li class="pf"><span class="c">✓</span>Sync BigCommerce & Shopify</li>
-          <li class="pf"><span class="c">✓</span>Runs de production</li>
-          <li class="pf"><span class="c">✓</span>Alertes de stock & traçabilité lots/DLC</li>
-          <li class="pf"><span class="c">✓</span>Gestion multi-entrepôts</li>
-          <li class="pf"><span class="c">✓</span>Application mobile (10 utilisateurs)</li>
+          <li class="pf plus">Tout le plan Starter, plus :</li>
+          <li class="pf"><span class="c">✓</span>Matières premières et recettes illimitées</li>
+          <li class="pf"><span class="c">✓</span>Prévision des achats de matières</li>
           <li class="pf"><span class="c">✓</span>Commandes fournisseurs</li>
-          <li class="pf off"><span class="x">—</span>Commandes B2B & rapports avancés</li>
+          <li class="pf"><span class="c">✓</span>Jusqu'à 10 utilisateurs</li>
+          <li class="pf"><span class="c">✓</span>1 emplacement</li>
         </ul>
-        <div class="pcta"><a href="#configurator" class="btn btn-primary" style="width:100%">Commencer l'essai</a></div>
+        <div class="pcta"><a href="https://apps.shopify.com/makerstocks?utm_source=makerstocks.com&amp;utm_medium=website&amp;utm_campaign=home-fr&amp;utm_content=pricing-pro" class="btn btn-primary-outlined" style="width:100%" rel="noopener">Démarrer l'essai gratuit</a></div>
       </div>
 
-      <div class="pcard card reveal" style="transition-delay:.2s">
+      <div class="pcard card reveal" style="transition-delay:0.3s">
         <div class="pname">Business</div>
         <div>
-          <div class="pprice"><span class="pcur">$</span><span class="pamount" id="pb">99</span><span class="pper">/mois</span></div>
+          <div class="pprice"><span class="pcur">$</span><span class="pamount">99</span><span class="pper">/mois</span></div>
         </div>
-        <div class="pdesc">La solution complète pour les ateliers professionnels.</div>
+        <div class="pdesc">Plusieurs sites, des revendeurs et un P&amp;L complet.</div>
         <div class="pdiv"></div>
         <ul class="pfeatures">
-          <li class="pf"><span class="c">✓</span>Recettes actives illimitées</li>
-          <li class="pf"><span class="c">✓</span>Entrepôts illimités</li>
-          <li class="pf"><span class="c">✓</span>Gestion des matières premières</li>
-          <li class="pf"><span class="c">✓</span>Sync BigCommerce & Shopify</li>
-          <li class="pf"><span class="c">✓</span>Runs de production</li>
-          <li class="pf"><span class="c">✓</span>Alertes de stock & traçabilité lots/DLC</li>
-          <li class="pf"><span class="c">✓</span>Application mobile (utilisateurs illimités)</li>
-          <li class="pf"><span class="c">✓</span>Commandes fournisseurs</li>
-          <li class="pf"><span class="c">✓</span>Commandes B2B & revendeurs</li>
-          <li class="pf"><span class="c">✓</span>Rapport P&L · Export comptable</li>
+          <li class="pf plus">Tout le plan Pro, plus :</li>
+          <li class="pf"><span class="c">✓</span>Emplacements multiples et transferts de lots</li>
+          <li class="pf"><span class="c">✓</span>Rapport P&amp;L</li>
+          <li class="pf"><span class="c">✓</span>Commandes B2B revendeurs</li>
+          <li class="pf"><span class="c">✓</span>Utilisateurs illimités</li>
         </ul>
-        <div class="pcta"><a href="#configurator" class="btn btn-primary-outlined" style="width:100%">Commencer l'essai</a></div>
+        <div class="pcta"><a href="https://apps.shopify.com/makerstocks?utm_source=makerstocks.com&amp;utm_medium=website&amp;utm_campaign=home-fr&amp;utm_content=pricing-business" class="btn btn-primary-outlined" style="width:100%" rel="noopener">Démarrer l'essai gratuit</a></div>
       </div>
 
     </div>
-    <p style="text-align:center; margin-top:1.5rem; font-size:.8125rem; color:var(--text-dim)">14 jours gratuits sur tous les plans · Sans engagement · Facturation via l'App Store BigCommerce ou Shopify</p>
+    <div class="pricing-link"><a href="pricing.html" class="btn btn-outlined">Comparer tous les plans →</a></div>
+    <p style="text-align:center; margin-top:1.25rem; font-size:.8125rem; color:var(--text-dim)">Plan gratuit disponible · 14 jours d'essai gratuit sur les plans payants · Prix en USD, facturés par Shopify</p>
   </div>
 </section>
 
 <!-- FINAL CTA -->
 <section class="final reveal">
   <div class="inner-narrow">
-    <h2 class="final-title">Votre prochain run<br>mérite d'être <span class="em">tracé.</span></h2>
-    <p class="final-sub">Installez MakerStocks depuis l'App Store BigCommerce ou Shopify. Votre premier run en moins de 30 minutes.</p>
+    <h2 class="final-title">Votre prochain lot<br>mérite d'être <span class="em">tracé.</span></h2>
+    <p class="final-sub">Installez MakerStocks depuis le Shopify App Store — aussi disponible sur BigCommerce. Votre premier ordre de production en moins de 30 minutes.</p>
     <div class="final-actions">
-      <a href="#pricing" class="btn btn-primary btn-lg">Voir les tarifs →</a>
-      <a href="docs/vue-ensemble.html" class="btn btn-outlined btn-lg" target="_blank">Lire la documentation</a>
+      <a href="https://apps.shopify.com/makerstocks?utm_source=makerstocks.com&amp;utm_medium=website&amp;utm_campaign=home-fr&amp;utm_content=final" class="btn btn-primary btn-lg" rel="noopener">Installer gratuitement sur Shopify →</a>
+      <a href="pricing.html" class="btn btn-outlined btn-lg">Voir les tarifs</a>
     </div>
-    <div class="final-note">Sans carte bancaire · Annulable à tout moment · Données conservées au passage payant</div>
+    <div class="final-note">Plan gratuit disponible · Plans payants : 14 jours d'essai gratuit · Vos données sont conservées quand vous changez de plan</div>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
   <div class="footer-l">
-    <img src="../img/logo.png" alt="MakerStocks" style="height:28px;width:auto;">
+    <img src="../img/logo.png" alt="MakerStocks" width="28" height="28" style="height:28px;width:auto;">
     <span class="footer-brand">MakerStocks</span>
-    <span class="footer-copy">· © 2026 · App BigCommerce & Shopify</span>
+    <span class="footer-copy">· © 2026 · App Shopify &amp; BigCommerce</span>
   </div>
   <div class="footer-links">
+    <a href="pricing.html">Tarifs</a>
     <a href="docs/vue-ensemble.html">Documentation</a>
     <a href="compare/craftybase-alternative.html">Alternative à Craftybase</a>
+    <a href="compare/fabrikator-alternative.html">Alternative à Fabrikatör</a>
     <a href="legal/privacy.html">Confidentialité</a>
     <a href="legal/tos.html">CGU</a>
-    <a href="docs/vue-ensemble.html">Support</a>
   </div>
 </footer>
 
@@ -960,20 +1123,26 @@ document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
 
 /* Configurator */
 const PLANS = {
+  free: { name:'Free', price:'Gratuit', cls:'free',
+    why:'Le plan Free couvre vos besoins actuels : coût réel FIFO, synchronisation du stock Shopify et alertes de stock bas pour 20 matières premières et 5 recettes. Passez au plan supérieur quand vous devez enregistrer vos lots.',
+    features:["Jusqu'à 20 matières premières · 5 recettes actives",'Coût réel (FIFO) · Synchro du stock Shopify','Alertes de stock bas','Lots et DLC (lecture seule)','1 emplacement · 1 utilisateur']
+  },
   starter: { name:'Starter', price:'29 $ / mois', cls:'starter',
-    why:'Votre profil correspond au plan Starter. Gérez jusqu\'à 20 recettes actives, vos matières premières et vos runs de production, avec alertes de stock, traçabilité lots/DLC et application mobile (1 utilisateur), synchronisé avec votre boutique BigCommerce ou Shopify.',
-    features:['Jusqu\'à 20 recettes actives','1 entrepôt · Alertes de stock & traçabilité lots/DLC','Application mobile (1 utilisateur)','Sync BigCommerce & Shopify · Runs de production','Import CSV / Excel']
+    why:'Votre profil correspond au plan Starter : traçabilité complète des lots et des dates de péremption, avec rapport de traçabilité et de rappel, exports et application mobile.',
+    features:["Jusqu'à 200 matières premières · 50 recettes actives",'Saisie et modification des lots et DLC','Rapport de traçabilité et de rappel · Exports','Application mobile','1 emplacement · 1 utilisateur']
   },
   pro: { name:'Pro', price:'59 $ / mois', cls:'pro',
-    why:'Votre profil correspond au plan Pro. Jusqu\'à 100 recettes actives, jusqu\'à 3 entrepôts, gestion multi-entrepôts, application mobile (10 utilisateurs) et commandes fournisseurs.',
-    features:['Jusqu\'à 100 recettes actives','Jusqu\'à 3 entrepôts · Gestion multi-entrepôts','Application mobile (10 utilisateurs)','Commandes fournisseurs','Alertes de stock & traçabilité lots/DLC']
+    why:'Votre profil correspond au plan Pro : matières premières et recettes illimitées, prévision des achats de matières, commandes fournisseurs et jusqu\'à 10 utilisateurs.',
+    features:['Matières premières et recettes illimitées','Prévision des achats de matières','Commandes fournisseurs',"Jusqu'à 10 utilisateurs",'Tout le plan Starter']
   },
   business: { name:'Business', price:'99 $ / mois', cls:'business',
-    why:'Votre profil correspond au plan Business. Recettes illimitées, commandes B2B & revendeurs, rapport P&L et export comptable, application mobile illimitée — la solution complète pour les ateliers professionnels.',
-    features:['Recettes actives illimitées','Commandes B2B & revendeurs','Rapport P&L · Export comptable','Application mobile (utilisateurs illimités)','Entrepôts illimités · Planning de production']
+    why:'Votre profil correspond au plan Business : emplacements multiples avec transferts de lots, rapport P&L, commandes B2B revendeurs et utilisateurs illimités.',
+    features:['Emplacements multiples · Transferts de lots','Rapport P&L','Commandes B2B revendeurs','Utilisateurs illimités','Tout le plan Pro']
   }
 };
-const hierarchy = {starter:1,pro:2,business:3};
+const hierarchy = {free:0,starter:1,pro:2,business:3};
+const SHOP_URL = 'https://apps.shopify.com/makerstocks?utm_source=makerstocks.com&utm_medium=website&utm_campaign=home-fr&utm_content=configurator-';
+const NOTES = { free:'Plan gratuit · Passez à un plan supérieur à tout moment depuis l\'app', paid:'14 jours d\'essai gratuit · Facturé par Shopify' };
 let cq = 1, answers = {};
 
 function pick(el, q, plan) {
@@ -1004,13 +1173,15 @@ function nextQ() {
 }
 
 function showResult() {
-  let best = 'starter';
+  let best = 'free';
   Object.values(answers).forEach(p => { if(hierarchy[p] > hierarchy[best]) best = p; });
   const d = PLANS[best];
   document.getElementById('rHeader').className = 'result-header ' + d.cls;
   document.getElementById('rName').textContent = d.name;
   document.getElementById('rPrice').textContent = d.price;
   document.getElementById('rWhy').textContent = d.why;
+  document.getElementById('rCta').href = SHOP_URL + best;
+  document.getElementById('rNote').textContent = best === 'free' ? NOTES.free : NOTES.paid;
   document.getElementById('rFeats').innerHTML = d.features.map(f=>`<li class="result-feature"><span class="ck">✓</span>${f}</li>`).join('');
   for(let i=1;i<=4;i++) document.getElementById('q'+i)?.classList.remove('active');
   document.getElementById('cfgFooter').style.display = 'none';
@@ -1033,16 +1204,6 @@ function restart() {
   document.getElementById('cfgHint').textContent = 'Sélectionnez une réponse';
 }
 
-function submitEmail() {
-  const email = document.getElementById('emailInput').value.trim();
-  if (!email || !email.includes('@')) {
-    document.getElementById('emailInput').style.borderColor = '#ef4444';
-    setTimeout(()=>document.getElementById('emailInput').style.borderColor='',1500);
-    return;
-  }
-  document.querySelector('#cfgResult .email-row').innerHTML =
-    `<div style="width:100%;padding:.75rem;background:var(--primary-50);border:1px solid var(--e200);border-radius:var(--radius);color:var(--e700);font-size:.875rem;font-weight:600;text-align:center">✓ On vous envoie le lien d'installation — vérifiez votre boîte mail.</div>`;
-}
 
 </script>
 </body>

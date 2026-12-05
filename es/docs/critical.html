@@ -4,6 +4,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>MakerStocks — Puntos críticos</title>
+<meta name="description" content="Puntos críticos de MakerStocks: consumo FIFO de lotes, caducidades, transferencias, pedidos a proveedores y cálculo del COGS de cada run.">
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&amp;family=DM+Mono:wght@400;500&amp;family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&amp;display=swap" rel="stylesheet"/>
@@ -298,7 +299,7 @@ code.inline { font-family:var(--font-mono); font-size:12.5px; background:var(--g
 <div class="topbar-actions">
 <a class="btn-sm" href="desktop-mobile.html">← Parte 3</a>
 
-<a class="btn-sm btn-primary" href="../index.html#pricing">Empezar prueba →</a>
+<a class="btn-sm btn-primary" href="https://apps.shopify.com/makerstocks?utm_source=makerstocks.com&amp;utm_medium=website&amp;utm_campaign=docs-es&amp;utm_content=critical" rel="noopener">Instalar gratis →</a>
 </div>
 </div>
 <div class="content">
@@ -379,7 +380,7 @@ code.inline { font-family:var(--font-mono); font-size:12.5px; background:var(--g
 <div class="mechanic-body">
 <div class="mechanic-title">En curso → Completado: deducción, crédito de stock, COGS</div>
 <div class="mechanic-desc">Al finalizar, se disparan simultáneamente tres acciones atómicas: (1) las materias primas se deducen del stock según el método FIFO, lote por lote, con registro de la trazabilidad; (2) el stock de productos terminados se acredita con el número de unidades producidas; (3) el COGS real del run se calcula a partir de los costes unitarios de los lotes consumidos. Estas tres operaciones solo son reversibles mediante un ajuste manual posterior.</div>
-<span class="mechanic-badge mb-pro">Trazabilidad de lotes — Pro+</span>
+<span class="mechanic-badge mb-pro">Trazabilidad de lotes — Starter+</span>
 </div>
 </div>
 <div class="mechanic-item">
@@ -587,7 +588,7 @@ code.inline { font-family:var(--font-mono); font-size:12.5px; background:var(--g
 <div class="mechanic-body">
 <div class="mechanic-title">Recepción — actualización del stock por línea</div>
 <div class="mechanic-desc">Desde el móvil (o el escritorio), el operario indica para cada línea: la cantidad realmente recibida, el número de lote del proveedor (opcional), la fecha de caducidad (obligatoria si el material lo exige) y el almacén de destino. La cantidad se acredita inmediatamente en el stock al validar. Si no todas las líneas se reciben por completo, la orden pasa a <code class="inline">PARTIELLEMENT_RECU</code>.</div>
-<span class="mechanic-badge mb-pro">Trazabilidad de lotes — Pro+</span>
+<span class="mechanic-badge mb-pro">Trazabilidad de lotes — Starter+</span>
 </div>
 </div>
 <div class="mechanic-item">
